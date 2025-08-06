@@ -57,6 +57,7 @@
                 } 
                 else if (data.step === 'dashboard') {
                     app.innerHTML = data.html;
+                    window.history.pushState({}, '', '/dashboard'); // ✅ Tambahan ini
                 } 
                 else if (data.error) {
                     alert(data.error);
